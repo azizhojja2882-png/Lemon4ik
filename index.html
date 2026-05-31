@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lemon4ik 🍋 | Minecraft YouTuber</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#fff7b2,#ffe066,#ffd43b);
+    color:#222;
+    overflow-x:hidden;
+}
+
+.navbar{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    backdrop-filter:blur(12px);
+    background:rgba(255,255,255,0.6);
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#e6a700;
+}
+
+.burger{
+    font-size:35px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.burger:hover{
+    transform:rotate(90deg);
+}
+
+.floating{
+    position:fixed;
+    border-radius:50%;
+    background:rgba(255,255,255,.2);
+    animation:float 8s infinite ease-in-out;
+    z-index:-1;
+}
+
+.f1{
+    width:180px;
+    height:180px;
+    top:15%;
+    left:5%;
+}
+
+.f2{
+    width:250px;
+    height:250px;
+    bottom:10%;
+    right:5%;
+    animation-delay:2s;
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-35px);}
+    100%{transform:translateY(0);}
+}
+
+header{
+    text-align:center;
+    padding:140px 20px 80px;
+}
+
+header h1{
+    font-size:90px;
+    color:#ffae00;
+    text-shadow:4px 4px white;
+}
+
+header p{
+    margin-top:20px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.about{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    padding:50px 20px;
+}
+
+.about h2{
+    font-size:45px;
+    color:#ff9900;
+    margin-bottom:20px;
+}
+
+.about p{
+    font-size:22px;
+    line-height:1.8;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    padding:60px 20px;
+}
+
+.card{
+    width:320px;
+    background:rgba(255,255,255,.9);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#ff9900;
+    margin-bottom:15px;
+}
+
+.card p{
+    line-height:1.6;
+}
+
+.subscribe{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.subscribe h2{
+    font-size:45px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    text-decoration:none;
+    color:black;
+    font-weight:bold;
+    font-size:24px;
+    padding:20px 40px;
+    border-radius:20px;
+    background:linear-gradient(45deg,#ffd43b,#ffb700);
+    box-shadow:0 10px 30px rgba(255,183,0,.4);
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:rgba(255,255,255,.3);
+    font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">🍋 Lemon4ik</div>
+    <div class="burger">☰</div>
+</div>
+
+<div class="floating f1"></div>
+<div class="floating f2"></div>
+
+<header>
+    <h1>LEMON4IK</h1>
+    <p>🔥 Ежедневные видео по Minecraft, хоррор-моды и крутые приключения!</p>
+</header>
+
+<section class="about">
+    <h2>🍋 Кто такой Lemon4ik?</h2>
+
+    <p>
+        Lemon4ik создаёт интересный Minecraft-контент.
+        На канале выходят хоррор-сборки, выживание,
+        необычные испытания и весёлые приключения.
+        Если любишь Minecraft и атмосферные ролики,
+        тебе точно понравится этот канал!
+    </p>
+</section>
+
+<section class="cards">
+
+    <div class="card">
+        <h3>🎥 Частые ролики</h3>
+        <p>
+            Новый контент выходит регулярно,
+            чтобы зрителям всегда было что посмотреть.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>⛏ Minecraft</h3>
+        <p>
+            Выживание, челленджи,
+            исследования и интересные моды.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>👻 Хоррор</h3>
+        <p>
+            Страшные существа,
+            жуткие приключения и атмосфера ужаса.
+        </p>
+    </div>
+
+</section>
+
+<section class="subscribe">
+
+    <h2>🚀 Подписывайся на канал!</h2>
+
+    <a class="btn"
+       href="https://youtube.com/@lemon4ik_00?si=fl5izdn17Wt_lunR"
+       target="_blank">
+       🍋 Перейти на канал
+    </a>
+
+</section>
+
+<footer>
+    🍋 Lemon4ik • Minecraft Creator
+</footer>
+
+</body>
+</html>
